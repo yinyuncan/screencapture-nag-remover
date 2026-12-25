@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "dbhub": {
-      "type": "http",
-      "url": "http://ddns.yimazhineng.cn:8078/mcp"
-    }
-  }
-}
